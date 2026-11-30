@@ -79,7 +79,7 @@ export default function Footer({ onOpenPortal }) {
               </li>
               <li className="bg-white/5 p-3 rounded-xl border border-white/10 mt-2">
                 <span className="text-white/90 font-medium block mb-1">Bib Distribution</span>
-                4 & 5 Dec 2026, 4:00 PM – 8:00 PM at NFSU Goa Campus, Canteen Area. Bring original ID + Registration ID.
+                To be announced soon!! at NFSU Goa Campus, Canteen Area. Bring original ID + Registration ID.
               </li>
             </ul>
           </div>

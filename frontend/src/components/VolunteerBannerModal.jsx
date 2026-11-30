@@ -50,7 +50,7 @@ export default function VolunteerBannerModal({ isOpen, onClose, onExploreVolunte
         {/* Modal Body: 100 Volunteers Banner Image */}
         <div className="relative overflow-y-auto overflow-x-hidden p-2 sm:p-3 bg-slate-100 flex items-center justify-center">
           <img
-            src="/volunteers-100-banner.webp"
+            src="/Adamya Dhavanam 2027 postponement flyer.png"
             alt="We are team of 100 volunteers - Adamya Dhavanam 2026"
             className="w-full h-auto max-h-[72vh] object-contain rounded-xl shadow-md cursor-pointer hover:opacity-95 transition-opacity"
             onClick={() => {

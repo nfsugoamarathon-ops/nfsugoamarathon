@@ -25,7 +25,7 @@ const STRIP_ITEMS = [
   {
     icon: '🏷️',
     highlight: 'BIB DISTRIBUTION:',
-    text: '4 & 5 Dec, 4:00 PM – 8:00 PM at NFSU Goa Campus, Canteen Area (Carry Original ID)',
+    text: 'To be Announced Soon!! at NFSU Goa Campus, Canteen Area (Carry Original ID)',
   },
   {
     icon: '⚡',
